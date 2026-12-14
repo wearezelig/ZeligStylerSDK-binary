@@ -36,9 +36,9 @@ Pod::Spec.new do |spec|
 
   # Closed-source binary distribution.
   spec.source = {
-    :http => "https://storage.googleapis.com/ios-widget-sdk-zelig-dev/ZeligStylerSDK-1.0.9.xcframework.zip",
+    :http => "https://storage.googleapis.com/ios-widget-sdk-zelig-dev/ZeligStylerSDK-1.0.10.xcframework.zip",
     :type => :zip,
-    :sha256 => "16fbaec163a2ffd89d263f4628ff985ea92d8062e27dcb038e9f5d9398c3b943"
+    :sha256 => "e4b42aa8bf991c7f118d28a35dd254772736edd4d69557aa84307932f8082ab4"
   }
   spec.vendored_frameworks = "ZeligStylerSDK.xcframework"
 

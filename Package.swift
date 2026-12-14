@@ -28,8 +28,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "ZeligStylerSDK",
-            url: "https://storage.googleapis.com/ios-widget-sdk-zelig-dev/ZeligStylerSDK-1.0.9.xcframework.zip",
-            checksum: "16fbaec163a2ffd89d263f4628ff985ea92d8062e27dcb038e9f5d9398c3b943"
+            url: "https://storage.googleapis.com/ios-widget-sdk-zelig-dev/ZeligStylerSDK-1.0.10.xcframework.zip",
+            checksum: "e4b42aa8bf991c7f118d28a35dd254772736edd4d69557aa84307932f8082ab4"
         )
     ]
 )
